@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "name": "demo_boundary_reference",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "demo_boundary_reference",
+      "properties": {
+        "id": "demo_boundary_reference",
+        "name": "Synthetic boundary reference",
+        "layer": "demo_boundary_reference",
+        "source": "Synthetic sample data",
+        "sourceNote": "Reference line only. It is not imported as a business object.",
+        "editableDraft": true,
+        "updatedAt": "2026-05-31",
+        "segments": [
+          "Demo land segment A",
+          "Demo land segment B"
+        ],
+        "note": "Public demo linework; not derived from any real location."
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              0.031,
+              0.047
+            ],
+            [
+              0.006,
+              0.038
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0.042,
+              0.006
+            ]
+          ],
+          [
+            [
+              0.088,
+              0.061
+            ],
+            [
+              0.062,
+              0.043
+            ],
+            [
+              0.067,
+              0.01
+            ],
+            [
+              0.108,
+              0.016
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

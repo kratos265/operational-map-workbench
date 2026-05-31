@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" color="currentColor">
+  <g transform="translate(4,0) scale(0.1333333)" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M156 432
+             H330
+             Q352 432 352 410
+             V318
+             Q352 300 358 286
+             Q366 270 366 250
+             V164
+             Q366 134 340 134
+             Q314 134 314 164
+             V188
+             M314 188V100
+             Q314 70 288 70
+             Q262 70 262 100
+             V186
+             M262 186V58
+             Q262 28 236 28
+             Q210 28 210 58
+             V188
+             M210 188V108
+             Q210 82 186 82
+             Q160 82 160 108
+             V250
+             L105 196
+             Q88 180 70 196
+             Q54 212 70 230
+             L150 314
+             Q156 320 156 330
+             V410
+             Q156 432 178 432"
+          vector-effect="non-scaling-stroke"/>
+    <path d="M210 104V236M262 100V236M314 164V236" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>

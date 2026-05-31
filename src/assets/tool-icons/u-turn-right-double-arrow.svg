@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" color="currentColor">
+  <g transform="scale(0.2909091)" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 45H72A38 38 0 0 0 34 83V135A38 38 0 0 0 72 173H150" vector-effect="non-scaling-stroke"/>
+  </g>
+  <g transform="scale(0.2909091)" fill="currentColor">
+    <path d="M128 18L190 45L128 72Z"/>
+    <path d="M128 146L190 173L128 200Z"/>
+  </g>
+</svg>

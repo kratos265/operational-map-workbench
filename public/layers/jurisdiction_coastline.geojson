@@ -1,0 +1,52 @@
+{
+  "type": "FeatureCollection",
+  "name": "demo_route",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "demo_route",
+      "properties": {
+        "id": "demo_route",
+        "name": "Synthetic demo route",
+        "layer": "demo_route",
+        "source": "Synthetic sample data",
+        "sourceNote": "Coordinates are fictional and only demonstrate route styling and distance measurement.",
+        "editableDraft": true,
+        "updatedAt": "2026-05-31"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              0.042,
+              0.006
+            ],
+            [
+              0.054,
+              0.028
+            ],
+            [
+              0.031,
+              0.047
+            ]
+          ],
+          [
+            [
+              0.108,
+              0.016
+            ],
+            [
+              0.116,
+              0.042
+            ],
+            [
+              0.088,
+              0.061
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

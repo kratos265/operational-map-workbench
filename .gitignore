@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.local
+*.log
+coverage/
+playwright-report/
+test-results/
+*.workspace-backup.json
+*markings*.geojson
+*attachments*

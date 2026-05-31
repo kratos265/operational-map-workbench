@@ -1,0 +1,81 @@
+{
+  "type": "FeatureCollection",
+  "name": "demo_area",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "demo_area",
+      "properties": {
+        "id": "demo_area",
+        "name": "Synthetic demo operating area",
+        "layer": "demo_area",
+        "source": "Synthetic sample data",
+        "sourceNote": "Coordinates are fictional and only demonstrate editing, measurement, and rendering workflows.",
+        "editableDraft": true,
+        "updatedAt": "2026-05-31",
+        "note": "Public demo geometry; not derived from any operational dataset."
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0.042,
+                0.006
+              ],
+              [
+                0.054,
+                0.028
+              ],
+              [
+                0.031,
+                0.047
+              ],
+              [
+                0.006,
+                0.038
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0.067,
+                0.01
+              ],
+              [
+                0.108,
+                0.016
+              ],
+              [
+                0.116,
+                0.042
+              ],
+              [
+                0.088,
+                0.061
+              ],
+              [
+                0.062,
+                0.043
+              ],
+              [
+                0.067,
+                0.01
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
